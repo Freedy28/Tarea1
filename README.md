@@ -22,11 +22,11 @@ El proyecto destaca por tener un código limpio, modular y un diseño unificado 
 
 | Textos | Botones | Selección |
 | :---: | :---: | :---: |
-| ![Fragmento Textos](capturas/textos.png) | ![Fragmento Botones](capturas/botones.png) | ![Fragmento Selección](capturas/seleccion.png) |
+| ![Fragmento Textos](Capturas/textos.png) | ![Fragmento Botones](Capturas/botones.png) | ![Fragmento Selección](Capturas/seleccion.png) |
 
 | Listas | Información |
 | :---: | :---: |
-| ![Fragmento Listas](capturas/listas.png) | ![Fragmento Información](capturas/informacion.png) |
+| ![Fragmento Listas](Capturas/listas.png) | ![Fragmento Información](Capturas/informacion.png) |
 
 ---
 
